@@ -8,9 +8,9 @@ O recurso `escola` possui os campos `id`, `nome` e `endereco`.
 
 ## Links
 
-- **Produção:** _preencher após o deploy na Vercel_
-- **Repositório:** _preencher com a URL do GitHub_
-- **API (mockapi.io):** _preencher com a URL do recurso_
+- **Produção:** https://api-client-escolas.vercel.app
+- **Repositório:** https://github.com/GustavoBudant/api-client-escolas
+- **API (mockapi.io):** https://6b0f00d59c7de9cee4072361.mockapi.io/escolas
 
 ## Funcionalidades
 
