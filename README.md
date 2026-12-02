@@ -18,7 +18,8 @@ O recurso `escola` possui os campos `id`, `nome` e `endereco`.
 - Cadastro de uma nova escola em modal, com validação dos campos;
 - Edição de uma escola existente;
 - Exclusão com confirmação;
-- Feedback das operações via toast.
+- Feedback das operações via toast;
+- Menu de navegação com as páginas **Escolas** e **Sobre**.
 
 ## Conceitos da aula neste projeto
 
